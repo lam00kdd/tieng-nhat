@@ -121,7 +121,7 @@ function buildDeck() {
 }
 function renderCard() {
   const box = $("#flash");
-  if (!deck.length) { box.innerHTML = '<div class="tx">Hết thẻ 🎉</div><div class="hint">Bỏ chọn “Ẩn từ đã thuộc” hoặc chọn bài khác.</div>'; updateStat(); return; }
+  if (!deck.length) { box.innerHTML = '<div class="tx">Hết thẻ · No cards left 🎉</div><div class="hint">Bỏ chọn “Ẩn từ đã thuộc” hoặc chọn bài khác.<br>Uncheck “Ẩn từ đã thuộc” or pick another lesson.</div>'; updateStat(); return; }
   const w = deck[pos % deck.length], mode = $("#cardMode").value;
   const front = mode === "ja"
     ? `<div class="big">${esc(w.ja)}</div>`
@@ -129,7 +129,7 @@ function renderCard() {
   const back = mode === "ja"
     ? `<div class="big">${esc(w.ja)}</div><div class="mid">${esc(w.kana)} · ${esc(w.romaji)}</div>${meaningHTML(w)}`
     : `<div class="big">${esc(w.ja)}</div><div class="mid">${esc(w.kana)} · ${esc(w.romaji)}</div>`;
-  box.innerHTML = (flipped ? back : front) + `<div class="hint">${flipped ? "" : "Bấm để lật thẻ"}</div>`;
+  box.innerHTML = (flipped ? back : front) + `<div class="hint">${flipped ? "" : "Bấm để lật thẻ · Click to flip"}</div>`;
   updateStat();
 }
 function flipCard() {
@@ -140,11 +140,13 @@ function flipCard() {
 }
 function mark(ok) {
   if (!deck.length) return;
-  const w = deck[pos % deck.length];
+  const idx = pos % deck.length, w = deck[idx];
   if (ok) known.add(wid(w)); else known.delete(wid(w));
   store.set("known", [...known]);
-  pos++; flipped = false;
-  if ($("#hideKnown").checked) { deck = deck.filter(x => !known.has(wid(x))); }
+  flipped = false;
+  // Khi ẩn từ đã thuộc: bỏ thẻ vừa thuộc khỏi bộ và giữ nguyên vị trí (thẻ kế tiếp tự dồn lên), tránh bỏ sót thẻ.
+  if (ok && $("#hideKnown").checked) deck.splice(idx, 1); else pos = idx + 1;
+  pos = deck.length ? pos % deck.length : 0;
   renderCard();
 }
 function updateStat() {
