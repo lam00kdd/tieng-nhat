@@ -1,0 +1,14 @@
+[
+  { "ja": "一", "kana": "いち", "romaji": "ichi", "en": "one (1)", "vi": "một (1)" },
+  { "ja": "二", "kana": "に", "romaji": "ni", "en": "two (2)", "vi": "hai (2)" },
+  { "ja": "三", "kana": "さん", "romaji": "san", "en": "three (3)", "vi": "ba (3)" },
+  { "ja": "四", "kana": "よん", "romaji": "yon / shi", "en": "four (4)", "vi": "bốn (4)" },
+  { "ja": "五", "kana": "ご", "romaji": "go", "en": "five (5)", "vi": "năm (5)" },
+  { "ja": "六", "kana": "ろく", "romaji": "roku", "en": "six (6)", "vi": "sáu (6)" },
+  { "ja": "七", "kana": "なな", "romaji": "nana / shichi", "en": "seven (7)", "vi": "bảy (7)" },
+  { "ja": "八", "kana": "はち", "romaji": "hachi", "en": "eight (8)", "vi": "tám (8)" },
+  { "ja": "九", "kana": "きゅう", "romaji": "kyū / ku", "en": "nine (9)", "vi": "chín (9)" },
+  { "ja": "十", "kana": "じゅう", "romaji": "jū", "en": "ten (10)", "vi": "mười (10)" },
+  { "ja": "百", "kana": "ひゃく", "romaji": "hyaku", "en": "hundred (100)", "vi": "một trăm (100)" },
+  { "ja": "千", "kana": "せん", "romaji": "sen", "en": "thousand (1,000)", "vi": "một nghìn (1.000)" }
+]

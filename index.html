@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nihongo – Học tiếng Nhật (Nhật-Anh, Nhật-Việt)</title>
+  <meta name="description" content="Web học tiếng Nhật miễn phí: từ điển Nhật-Anh, Nhật-Việt, flashcard, quiz, bảng Hiragana và Katakana.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="logo">日</span><div><b>Nihongo</b><small>Học tiếng Nhật · Nhật-Anh · Nhật-Việt</small></div></div>
+    <div class="lang">
+      <span>Nghĩa:</span>
+      <button class="chip on" data-lang="both">Anh + Việt</button>
+      <button class="chip" data-lang="vi">Việt</button>
+      <button class="chip" data-lang="en">English</button>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab on" data-tab="dict">Từ điển</button>
+    <button class="tab" data-tab="cards">Flashcard</button>
+    <button class="tab" data-tab="quiz">Quiz</button>
+    <button class="tab" data-tab="kana">Bảng chữ cái</button>
+  </nav>
+
+  <main>
+    <!-- Từ điển -->
+    <section id="dict" class="panel on">
+      <div class="bar">
+        <input id="q" type="search" placeholder="Tìm: 水, みず, mizu, water, nước ..." autocomplete="off">
+        <select id="cat"></select>
+        <select id="lvl"><option value="">Mọi cấp</option><option>N5</option><option>N4</option></select>
+      </div>
+      <p id="count" class="muted"></p>
+      <div id="list" class="list"></div>
+    </section>
+
+    <!-- Flashcard -->
+    <section id="cards" class="panel">
+      <div class="bar">
+        <select id="cardCat"></select>
+        <select id="cardMode">
+          <option value="ja">Hỏi: tiếng Nhật → nghĩa</option>
+          <option value="mean">Hỏi: nghĩa → tiếng Nhật</option>
+        </select>
+        <label class="chk"><input type="checkbox" id="hideKnown"> Ẩn từ đã thuộc</label>
+      </div>
+      <div class="flash" id="flash" tabindex="0" aria-live="polite"></div>
+      <div class="row">
+        <button class="btn bad" id="again">Chưa thuộc</button>
+        <button class="btn" id="flip">Lật thẻ (Space)</button>
+        <button class="btn good" id="know">Đã thuộc</button>
+      </div>
+      <p id="cardStat" class="muted center"></p>
+    </section>
+
+    <!-- Quiz -->
+    <section id="quiz" class="panel">
+      <div class="bar">
+        <select id="quizCat"></select>
+        <select id="quizDir">
+          <option value="ja2m">Nhật → nghĩa</option>
+          <option value="m2ja">Nghĩa → Nhật</option>
+        </select>
+        <select id="quizLang">
+          <option value="vi">Đáp án tiếng Việt</option>
+          <option value="en">Đáp án tiếng Anh</option>
+        </select>
+        <button class="btn" id="quizStart">Bắt đầu (10 câu)</button>
+      </div>
+      <div id="quizBox" class="quizbox"></div>
+    </section>
+
+    <!-- Kana -->
+    <section id="kana" class="panel">
+      <div class="bar">
+        <button class="chip on" data-kana="hira">Hiragana ひらがな</button>
+        <button class="chip" data-kana="kata">Katakana カタカナ</button>
+        <span class="muted">Bấm vào ô để nghe phát âm</span>
+      </div>
+      <div id="kanaGrid" class="kana"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Phát âm dùng giọng đọc của trình duyệt (Web Speech API). Tiến độ lưu trên máy bạn (localStorage). Mã nguồn mở, deploy miễn phí qua GitHub Pages.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

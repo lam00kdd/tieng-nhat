@@ -1,0 +1,7 @@
+[
+  { "id": "n5-01", "title": "Bài 1 · Chào hỏi", "level": "N5", "file": "n5-01-chao-hoi.json" },
+  { "id": "n5-02", "title": "Bài 2 · Số đếm", "level": "N5", "file": "n5-02-so-dem.json" },
+  { "id": "n5-03", "title": "Bài 3 · Gia đình và con người", "level": "N5", "file": "n5-03-gia-dinh.json" },
+  { "id": "n5-04", "title": "Bài 4 · Ăn uống", "level": "N5", "file": "n5-04-an-uong.json" },
+  { "id": "n5-05", "title": "Bài 5 · Động từ cơ bản", "level": "N5", "file": "n5-05-dong-tu.json" }
+]

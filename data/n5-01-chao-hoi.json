@@ -1,0 +1,14 @@
+[
+  { "ja": "こんにちは", "kana": "こんにちは", "romaji": "konnichiwa", "en": "Hello; good afternoon", "vi": "Xin chào (ban ngày)" },
+  { "ja": "おはようございます", "kana": "おはようございます", "romaji": "ohayō gozaimasu", "en": "Good morning", "vi": "Chào buổi sáng" },
+  { "ja": "こんばんは", "kana": "こんばんは", "romaji": "konbanwa", "en": "Good evening", "vi": "Chào buổi tối" },
+  { "ja": "ありがとう", "kana": "ありがとう", "romaji": "arigatō", "en": "Thank you", "vi": "Cảm ơn",
+    "ex": { "ja": "ありがとうございます。", "en": "Thank you very much.", "vi": "Cảm ơn bạn rất nhiều." } },
+  { "ja": "すみません", "kana": "すみません", "romaji": "sumimasen", "en": "Excuse me; I'm sorry", "vi": "Xin lỗi; xin phép cho hỏi" },
+  { "ja": "さようなら", "kana": "さようなら", "romaji": "sayōnara", "en": "Goodbye", "vi": "Tạm biệt" },
+  { "ja": "おやすみなさい", "kana": "おやすみなさい", "romaji": "oyasuminasai", "en": "Good night", "vi": "Chúc ngủ ngon" },
+  { "ja": "はい", "kana": "はい", "romaji": "hai", "en": "Yes", "vi": "Vâng; dạ" },
+  { "ja": "いいえ", "kana": "いいえ", "romaji": "iie", "en": "No", "vi": "Không" },
+  { "ja": "お願いします", "kana": "おねがいします", "romaji": "onegai shimasu", "en": "Please", "vi": "Làm ơn; nhờ bạn",
+    "ex": { "ja": "水をお願いします。", "en": "Water, please.", "vi": "Cho tôi xin nước." } }
+]

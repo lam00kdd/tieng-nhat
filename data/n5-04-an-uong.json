@@ -1,0 +1,12 @@
+[
+  { "ja": "水", "kana": "みず", "romaji": "mizu", "en": "water", "vi": "nước" },
+  { "ja": "お茶", "kana": "おちゃ", "romaji": "ocha", "en": "tea", "vi": "trà" },
+  { "ja": "ご飯", "kana": "ごはん", "romaji": "gohan", "en": "cooked rice; meal", "vi": "cơm; bữa ăn" },
+  { "ja": "肉", "kana": "にく", "romaji": "niku", "en": "meat", "vi": "thịt" },
+  { "ja": "魚", "kana": "さかな", "romaji": "sakana", "en": "fish", "vi": "cá" },
+  { "ja": "野菜", "kana": "やさい", "romaji": "yasai", "en": "vegetables", "vi": "rau củ" },
+  { "ja": "果物", "kana": "くだもの", "romaji": "kudamono", "en": "fruit", "vi": "trái cây" },
+  { "ja": "卵", "kana": "たまご", "romaji": "tamago", "en": "egg", "vi": "trứng" },
+  { "ja": "牛乳", "kana": "ぎゅうにゅう", "romaji": "gyūnyū", "en": "milk", "vi": "sữa bò" },
+  { "ja": "パン", "kana": "パン", "romaji": "pan", "en": "bread", "vi": "bánh mì" }
+]

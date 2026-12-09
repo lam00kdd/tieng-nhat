@@ -1,0 +1,13 @@
+[
+  { "ja": "家族", "kana": "かぞく", "romaji": "kazoku", "en": "family", "vi": "gia đình" },
+  { "ja": "父", "kana": "ちち", "romaji": "chichi", "en": "father (my own)", "vi": "bố (của mình)" },
+  { "ja": "母", "kana": "はは", "romaji": "haha", "en": "mother (my own)", "vi": "mẹ (của mình)" },
+  { "ja": "兄", "kana": "あに", "romaji": "ani", "en": "older brother (my own)", "vi": "anh trai (của mình)" },
+  { "ja": "姉", "kana": "あね", "romaji": "ane", "en": "older sister (my own)", "vi": "chị gái (của mình)" },
+  { "ja": "弟", "kana": "おとうと", "romaji": "otōto", "en": "younger brother", "vi": "em trai" },
+  { "ja": "妹", "kana": "いもうと", "romaji": "imōto", "en": "younger sister", "vi": "em gái" },
+  { "ja": "友達", "kana": "ともだち", "romaji": "tomodachi", "en": "friend", "vi": "bạn bè",
+    "ex": { "ja": "友達と話します。", "en": "I talk with my friend.", "vi": "Tôi nói chuyện với bạn." } },
+  { "ja": "先生", "kana": "せんせい", "romaji": "sensei", "en": "teacher", "vi": "giáo viên; thầy cô" },
+  { "ja": "学生", "kana": "がくせい", "romaji": "gakusei", "en": "student", "vi": "học sinh; sinh viên" }
+]
