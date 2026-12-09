@@ -1,0 +1,18 @@
+[
+  { "ja": "帰る", "kana": "かえる", "romaji": "kaeru", "en": "to return; to go home", "vi": "về (nhà)" },
+  { "ja": "電車", "kana": "でんしゃ", "romaji": "densha", "en": "train", "vi": "tàu điện",
+    "ex": { "ja": "電車で会社へ行きます。", "en": "I go to the office by train.", "vi": "Tôi đi đến công ty bằng tàu điện." } },
+  { "ja": "地下鉄", "kana": "ちかてつ", "romaji": "chikatetsu", "en": "subway", "vi": "tàu điện ngầm" },
+  { "ja": "新幹線", "kana": "しんかんせん", "romaji": "shinkansen", "en": "bullet train", "vi": "tàu cao tốc Shinkansen" },
+  { "ja": "バス", "kana": "バス", "romaji": "basu", "en": "bus", "vi": "xe buýt" },
+  { "ja": "タクシー", "kana": "タクシー", "romaji": "takushī", "en": "taxi", "vi": "taxi" },
+  { "ja": "自転車", "kana": "じてんしゃ", "romaji": "jitensha", "en": "bicycle", "vi": "xe đạp" },
+  { "ja": "飛行機", "kana": "ひこうき", "romaji": "hikōki", "en": "airplane", "vi": "máy bay" },
+  { "ja": "歩いて", "kana": "あるいて", "romaji": "aruite", "en": "on foot", "vi": "đi bộ" },
+  { "ja": "駅", "kana": "えき", "romaji": "eki", "en": "station", "vi": "nhà ga" },
+  { "ja": "学校", "kana": "がっこう", "romaji": "gakkō", "en": "school", "vi": "trường học" },
+  { "ja": "誕生日", "kana": "たんじょうび", "romaji": "tanjōbi", "en": "birthday", "vi": "sinh nhật" },
+  { "ja": "先週", "kana": "せんしゅう", "romaji": "senshū", "en": "last week", "vi": "tuần trước" },
+  { "ja": "来週", "kana": "らいしゅう", "romaji": "raishū", "en": "next week", "vi": "tuần sau" },
+  { "ja": "一人で", "kana": "ひとりで", "romaji": "hitori de", "en": "alone; by oneself", "vi": "một mình" }
+]

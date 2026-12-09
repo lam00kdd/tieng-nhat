@@ -1,0 +1,17 @@
+[
+  { "ja": "今", "kana": "いま", "romaji": "ima", "en": "now", "vi": "bây giờ" },
+  { "ja": "朝", "kana": "あさ", "romaji": "asa", "en": "morning", "vi": "buổi sáng" },
+  { "ja": "昼", "kana": "ひる", "romaji": "hiru", "en": "daytime; noon", "vi": "buổi trưa; ban ngày" },
+  { "ja": "晩", "kana": "ばん", "romaji": "ban", "en": "evening; night", "vi": "buổi tối" },
+  { "ja": "昨日", "kana": "きのう", "romaji": "kinō", "en": "yesterday", "vi": "hôm qua" },
+  { "ja": "今日", "kana": "きょう", "romaji": "kyō", "en": "today", "vi": "hôm nay" },
+  { "ja": "明日", "kana": "あした", "romaji": "ashita", "en": "tomorrow", "vi": "ngày mai" },
+  { "ja": "毎日", "kana": "まいにち", "romaji": "mainichi", "en": "every day", "vi": "mỗi ngày" },
+  { "ja": "起きる", "kana": "おきる", "romaji": "okiru", "en": "to wake up; to get up", "vi": "thức dậy",
+    "ex": { "ja": "毎朝六時に起きます。", "en": "I wake up at six every morning.", "vi": "Mỗi sáng tôi thức dậy lúc 6 giờ." } },
+  { "ja": "寝る", "kana": "ねる", "romaji": "neru", "en": "to sleep; to go to bed", "vi": "ngủ" },
+  { "ja": "働く", "kana": "はたらく", "romaji": "hataraku", "en": "to work", "vi": "làm việc" },
+  { "ja": "休む", "kana": "やすむ", "romaji": "yasumu", "en": "to rest; to take a day off", "vi": "nghỉ ngơi; nghỉ làm" },
+  { "ja": "終わる", "kana": "おわる", "romaji": "owaru", "en": "to finish; to end", "vi": "kết thúc" },
+  { "ja": "月曜日", "kana": "げつようび", "romaji": "getsuyōbi", "en": "Monday", "vi": "thứ Hai" }
+]

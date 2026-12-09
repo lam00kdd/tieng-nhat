@@ -30,8 +30,8 @@ input[type=search]{flex:1;min-width:200px}
 .entry .jp{font:600 28px var(--jp);display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 .entry .kana{font:16px var(--jp);color:var(--accent)}
 .entry .romaji{color:var(--muted);font-size:13px}
-.entry .m{margin-top:6px;font-size:15px}
-.entry .m b{display:inline-block;min-width:26px;font-size:11px;color:#fff;background:var(--accent2);border-radius:4px;padding:0 5px;margin-right:6px;text-align:center}
+.m{margin-top:6px;font-size:15px}
+.m b{display:inline-block;min-width:26px;font-size:11px;color:#fff;background:var(--accent2);border-radius:4px;padding:0 5px;margin-right:6px;text-align:center}
 .entry .ex{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:14px}
 .entry .ex .jp2{font:16px var(--jp)}
 .tag{font-size:11px;border:1px solid var(--line);border-radius:6px;padding:0 6px;color:var(--muted);margin-left:4px}

@@ -1,0 +1,18 @@
+[
+  { "ja": "わたし", "kana": "わたし", "romaji": "watashi", "en": "I", "vi": "tôi",
+    "ex": { "ja": "わたしはリンです。", "en": "I am Linh.", "vi": "Tôi là Linh." } },
+  { "ja": "あなた", "kana": "あなた", "romaji": "anata", "en": "you", "vi": "bạn" },
+  { "ja": "あの人", "kana": "あのひと", "romaji": "ano hito", "en": "that person", "vi": "người kia" },
+  { "ja": "〜さん", "kana": "〜さん", "romaji": "-san", "en": "Mr. / Ms. (polite suffix)", "vi": "anh / chị / ông / bà (hậu tố lịch sự)" },
+  { "ja": "〜人", "kana": "〜じん", "romaji": "-jin", "en": "person from (country)", "vi": "người (nước ...)",
+    "ex": { "ja": "ベトナム人です。", "en": "I am Vietnamese.", "vi": "Tôi là người Việt Nam." } },
+  { "ja": "会社員", "kana": "かいしゃいん", "romaji": "kaishain", "en": "company employee", "vi": "nhân viên công ty" },
+  { "ja": "銀行員", "kana": "ぎんこういん", "romaji": "ginkōin", "en": "bank employee", "vi": "nhân viên ngân hàng" },
+  { "ja": "医者", "kana": "いしゃ", "romaji": "isha", "en": "doctor", "vi": "bác sĩ" },
+  { "ja": "エンジニア", "kana": "エンジニア", "romaji": "enjinia", "en": "engineer", "vi": "kỹ sư" },
+  { "ja": "大学", "kana": "だいがく", "romaji": "daigaku", "en": "university", "vi": "trường đại học" },
+  { "ja": "誰", "kana": "だれ", "romaji": "dare", "en": "who", "vi": "ai" },
+  { "ja": "〜歳", "kana": "〜さい", "romaji": "-sai", "en": "years old", "vi": "~ tuổi" },
+  { "ja": "はじめまして", "kana": "はじめまして", "romaji": "hajimemashite", "en": "Nice to meet you (first meeting)", "vi": "Rất vui được gặp lần đầu" },
+  { "ja": "どうぞよろしくお願いします", "kana": "どうぞよろしくおねがいします", "romaji": "dōzo yoroshiku onegai shimasu", "en": "Pleased to meet you; I look forward to working with you", "vi": "Rất mong được giúp đỡ" }
+]

@@ -1,0 +1,19 @@
+[
+  { "ja": "ここ", "kana": "ここ", "romaji": "koko", "en": "here", "vi": "ở đây",
+    "ex": { "ja": "ここは教室です。", "en": "This is the classroom.", "vi": "Đây là lớp học." } },
+  { "ja": "そこ", "kana": "そこ", "romaji": "soko", "en": "there (near you)", "vi": "ở đó" },
+  { "ja": "あそこ", "kana": "あそこ", "romaji": "asoko", "en": "over there", "vi": "ở kia" },
+  { "ja": "どこ", "kana": "どこ", "romaji": "doko", "en": "where", "vi": "ở đâu",
+    "ex": { "ja": "トイレはどこですか。", "en": "Where is the restroom?", "vi": "Nhà vệ sinh ở đâu ạ?" } },
+  { "ja": "教室", "kana": "きょうしつ", "romaji": "kyōshitsu", "en": "classroom", "vi": "lớp học" },
+  { "ja": "食堂", "kana": "しょくどう", "romaji": "shokudō", "en": "cafeteria", "vi": "nhà ăn" },
+  { "ja": "事務所", "kana": "じむしょ", "romaji": "jimusho", "en": "office", "vi": "văn phòng" },
+  { "ja": "会議室", "kana": "かいぎしつ", "romaji": "kaigishitsu", "en": "meeting room", "vi": "phòng họp" },
+  { "ja": "部屋", "kana": "へや", "romaji": "heya", "en": "room", "vi": "căn phòng" },
+  { "ja": "トイレ", "kana": "トイレ", "romaji": "toire", "en": "restroom", "vi": "nhà vệ sinh" },
+  { "ja": "階段", "kana": "かいだん", "romaji": "kaidan", "en": "stairs", "vi": "cầu thang" },
+  { "ja": "電話", "kana": "でんわ", "romaji": "denwa", "en": "telephone", "vi": "điện thoại" },
+  { "ja": "国", "kana": "くに", "romaji": "kuni", "en": "country", "vi": "đất nước; quê hương" },
+  { "ja": "会社", "kana": "かいしゃ", "romaji": "kaisha", "en": "company", "vi": "công ty" },
+  { "ja": "家", "kana": "うち", "romaji": "uchi", "en": "home; house", "vi": "nhà" }
+]

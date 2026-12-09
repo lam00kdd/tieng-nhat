@@ -1,7 +1,12 @@
 [
-  { "id": "n5-01", "title": "Bài 1 · Chào hỏi", "level": "N5", "file": "n5-01-chao-hoi.json" },
-  { "id": "n5-02", "title": "Bài 2 · Số đếm", "level": "N5", "file": "n5-02-so-dem.json" },
-  { "id": "n5-03", "title": "Bài 3 · Gia đình và con người", "level": "N5", "file": "n5-03-gia-dinh.json" },
-  { "id": "n5-04", "title": "Bài 4 · Ăn uống", "level": "N5", "file": "n5-04-an-uong.json" },
-  { "id": "n5-05", "title": "Bài 5 · Động từ cơ bản", "level": "N5", "file": "n5-05-dong-tu.json" }
+  { "id": "mnn-01", "title": "Minna 1 · Giới thiệu bản thân", "level": "N5", "file": "mnn-01.json" },
+  { "id": "mnn-02", "title": "Minna 2 · Đồ vật quanh ta", "level": "N5", "file": "mnn-02.json" },
+  { "id": "mnn-03", "title": "Minna 3 · Địa điểm", "level": "N5", "file": "mnn-03.json" },
+  { "id": "mnn-04", "title": "Minna 4 · Thời gian và sinh hoạt hằng ngày", "level": "N5", "file": "mnn-04.json" },
+  { "id": "mnn-05", "title": "Minna 5 · Đi lại và phương tiện", "level": "N5", "file": "mnn-05.json" },
+  { "id": "n5-01", "title": "Chủ đề · Chào hỏi", "level": "N5", "file": "n5-01-chao-hoi.json" },
+  { "id": "n5-02", "title": "Chủ đề · Số đếm", "level": "N5", "file": "n5-02-so-dem.json" },
+  { "id": "n5-03", "title": "Chủ đề · Gia đình và con người", "level": "N5", "file": "n5-03-gia-dinh.json" },
+  { "id": "n5-04", "title": "Chủ đề · Ăn uống", "level": "N5", "file": "n5-04-an-uong.json" },
+  { "id": "n5-05", "title": "Chủ đề · Động từ cơ bản", "level": "N5", "file": "n5-05-dong-tu.json" }
 ]

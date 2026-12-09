@@ -1,0 +1,18 @@
+[
+  { "ja": "これ", "kana": "これ", "romaji": "kore", "en": "this (near me)", "vi": "cái này",
+    "ex": { "ja": "これは本です。", "en": "This is a book.", "vi": "Đây là quyển sách." } },
+  { "ja": "それ", "kana": "それ", "romaji": "sore", "en": "that (near you)", "vi": "cái đó" },
+  { "ja": "あれ", "kana": "あれ", "romaji": "are", "en": "that over there", "vi": "cái kia" },
+  { "ja": "本", "kana": "ほん", "romaji": "hon", "en": "book", "vi": "sách" },
+  { "ja": "辞書", "kana": "じしょ", "romaji": "jisho", "en": "dictionary", "vi": "từ điển" },
+  { "ja": "新聞", "kana": "しんぶん", "romaji": "shinbun", "en": "newspaper", "vi": "báo" },
+  { "ja": "ノート", "kana": "ノート", "romaji": "nōto", "en": "notebook", "vi": "vở" },
+  { "ja": "鉛筆", "kana": "えんぴつ", "romaji": "enpitsu", "en": "pencil", "vi": "bút chì" },
+  { "ja": "かばん", "kana": "かばん", "romaji": "kaban", "en": "bag", "vi": "cặp; túi xách" },
+  { "ja": "傘", "kana": "かさ", "romaji": "kasa", "en": "umbrella", "vi": "ô; dù" },
+  { "ja": "時計", "kana": "とけい", "romaji": "tokei", "en": "watch; clock", "vi": "đồng hồ" },
+  { "ja": "鍵", "kana": "かぎ", "romaji": "kagi", "en": "key", "vi": "chìa khóa" },
+  { "ja": "車", "kana": "くるま", "romaji": "kuruma", "en": "car", "vi": "xe hơi" },
+  { "ja": "机", "kana": "つくえ", "romaji": "tsukue", "en": "desk", "vi": "bàn học" },
+  { "ja": "椅子", "kana": "いす", "romaji": "isu", "en": "chair", "vi": "ghế" }
+]
